@@ -1,0 +1,12 @@
+node_modules/
+npm-debug.log
+.env
+.DS_Store
+
+# Docker / datos locales
+mysql-master/data/
+mysql-slave/data/
+*.log
+
+# VS Code opcional
+.vscode/
